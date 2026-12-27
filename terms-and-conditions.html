@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Terms & Conditions – Sherubhai XO</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0a0a1a;
+      background-image:
+        radial-gradient(ellipse at 20% 20%, rgba(120, 40, 200, 0.35) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 80%, rgba(0, 200, 255, 0.25) 0%, transparent 50%),
+        radial-gradient(ellipse at 50% 50%, rgba(255, 0, 150, 0.15) 0%, transparent 60%);
+      color: #e0e0ff;
+      padding: 40px 20px;
+    }
+
+    .container { max-width: 860px; margin: 0 auto; }
+
+    header { text-align: center; margin-bottom: 40px; }
+
+    .logo-title {
+      font-size: 2.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #ff00cc, #00eaff, #a855f7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: 2px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: rgba(200, 200, 255, 0.6);
+      margin-top: 6px;
+      letter-spacing: 1px;
+    }
+
+    .neon-line {
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #a855f7, #00eaff, #ff00cc, transparent);
+      margin: 20px auto;
+      border-radius: 2px;
+      box-shadow: 0 0 10px #a855f7, 0 0 20px #00eaff;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 20px;
+      padding: 32px 36px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.08);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .glass-card:hover {
+      box-shadow: 0 8px 40px rgba(168,85,247,0.2), 0 0 0 1px rgba(168,85,247,0.2), inset 0 1px 0 rgba(255,255,255,0.1);
+    }
+
+    .effective-date {
+      text-align: center;
+      font-size: 0.85rem;
+      color: rgba(200,200,255,0.5);
+      margin-bottom: 8px;
+    }
+
+    .intro-text {
+      text-align: center;
+      font-size: 1rem;
+      color: rgba(220,220,255,0.75);
+      line-height: 1.7;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #c084fc;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: linear-gradient(180deg, #ff00cc, #a855f7);
+      border-radius: 2px;
+      box-shadow: 0 0 8px #ff00cc;
+      flex-shrink: 0;
+    }
+
+    p, li {
+      font-size: 0.95rem;
+      color: rgba(210,210,255,0.75);
+      line-height: 1.75;
+    }
+
+    ul { padding-left: 20px; margin-top: 8px; }
+    li { margin-bottom: 6px; }
+
+    a {
+      color: #00eaff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(0,234,255,0.3);
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    a:hover { color: #ff00cc; border-color: rgba(255,0,204,0.5); }
+
+    .highlight-box {
+      background: rgba(168,85,247,0.1);
+      border: 1px solid rgba(168,85,247,0.25);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-top: 12px;
+    }
+
+    .contact-card { text-align: center; }
+    .contact-card p { margin-bottom: 12px; }
+
+    .email-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, rgba(255,0,204,0.15), rgba(0,234,255,0.15));
+      border: 1px solid rgba(0,234,255,0.3);
+      border-radius: 30px;
+      padding: 10px 28px;
+      font-size: 1rem;
+      color: #00eaff;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      box-shadow: 0 0 16px rgba(0,234,255,0.15);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.8rem;
+      color: rgba(200,200,255,0.35);
+    }
+
+    footer a { color: rgba(168,85,247,0.7); border-bottom-color: rgba(168,85,247,0.3); }
+    footer p + p { margin-top: 6px; }
+
+    @media (max-width: 600px) {
+      .glass-card { padding: 22px 18px; }
+      .logo-title { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="logo-title">Sherubhai XO</div>
+    <div class="subtitle">Terms &amp; Conditions</div>
+    <div class="neon-line"></div>
+  </header>
+
+  <div class="glass-card">
+    <p class="effective-date">Effective Date: July 1, 2025</p>
+    <p class="intro-text">
+      By downloading or using <strong>Sherubhai XO</strong>, you agree to these Terms &amp; Conditions.
+      Please read them carefully before playing.
+    </p>
+  </div>
+
+  <div class="glass-card">
+    <h2>1. Acceptance of Terms</h2>
+    <p>By accessing or using Sherubhai XO ("the Game"), you confirm that you are at least 13 years of age and agree to be bound by these Terms. If you do not agree, please uninstall and discontinue use of the Game.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>2. License to Use</h2>
+    <p>We grant you a limited, non-exclusive, non-transferable, revocable license to install and play Sherubhai XO for personal, non-commercial entertainment purposes only. You may not:</p>
+    <ul>
+      <li>Copy, modify, or distribute the Game or its assets</li>
+      <li>Reverse-engineer, decompile, or disassemble the Game</li>
+      <li>Use the Game for any commercial purpose without written consent</li>
+      <li>Remove or alter any proprietary notices or labels</li>
+    </ul>
+  </div>
+
+  <div class="glass-card">
+    <h2>3. Game Features</h2>
+    <p>Sherubhai XO includes the following features:</p>
+    <ul>
+      <li>Single-player Tic Tac Toe against AI with multiple difficulty levels</li>
+      <li>2-Player Pass &amp; Play mode on a single device</li>
+      <li>Neon visual effects, synthesized sound effects, and haptic feedback</li>
+      <li>Local score persistence stored on your device</li>
+    </ul>
+    <div class="highlight-box">
+      <p>All game progress and scores are stored locally on your device. Uninstalling the Game will permanently delete this data.</p>
+    </div>
+  </div>
+
+  <div class="glass-card">
+    <h2>4. Advertisements</h2>
+    <p>Sherubhai XO is free-to-play and supported by advertisements powered by <strong>Google AdMob</strong>. The Game displays:</p>
+    <ul>
+      <li>Anchored Adaptive Banner Ads</li>
+      <li>Interstitial Ads between game sessions</li>
+    </ul>
+    <p style="margin-top:10px;">Ad delivery may use non-personal device identifiers and usage data. By using the Game, you consent to the display of these advertisements. We are not responsible for the content of third-party ads.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>5. Intellectual Property</h2>
+    <p>All content within Sherubhai XO — including but not limited to the "Sherubhai" character, artwork, neon graphics, sound effects, and game logic — is the exclusive intellectual property of the developer. Unauthorized reproduction or use is strictly prohibited.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>6. Disclaimer of Warranties</h2>
+    <p>The Game is provided <strong>"as is"</strong> without warranties of any kind, express or implied. We do not guarantee that the Game will be error-free, uninterrupted, or free of viruses. Your use of the Game is at your sole risk.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>7. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by applicable law, the developer shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of or inability to use the Game, including loss of data or device damage.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>8. Changes to Terms</h2>
+    <p>We reserve the right to update these Terms at any time. Continued use of the Game after changes are posted constitutes your acceptance of the revised Terms. We encourage you to review this page periodically.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>9. Governing Law</h2>
+    <p>These Terms are governed by the laws of India. Any disputes arising from these Terms shall be subject to the exclusive jurisdiction of the courts located in India.</p>
+  </div>
+
+  <div class="glass-card contact-card">
+    <h2 style="justify-content:center;">10. Contact Us</h2>
+    <p>If you have any questions about these Terms &amp; Conditions, please reach out:</p>
+    <a href="mailto:Walunjrohit38@gmail.com" class="email-badge">Walunjrohit38@gmail.com</a>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Sherubhai XO. All rights reserved.</p>
+    <p><a href="privacy-policy.html">Privacy Policy</a></p>
+  </footer>
+
+</div>
+</body>
+</html>

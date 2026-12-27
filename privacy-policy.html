@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – Sherubhai XO</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0a0a1a;
+      background-image:
+        radial-gradient(ellipse at 20% 20%, rgba(120, 40, 200, 0.35) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 80%, rgba(0, 200, 255, 0.25) 0%, transparent 50%),
+        radial-gradient(ellipse at 50% 50%, rgba(255, 0, 150, 0.15) 0%, transparent 60%);
+      color: #e0e0ff;
+      padding: 40px 20px;
+    }
+
+    .container { max-width: 860px; margin: 0 auto; }
+
+    header { text-align: center; margin-bottom: 40px; }
+
+    .logo-title {
+      font-size: 2.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #ff00cc, #00eaff, #a855f7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: 2px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: rgba(200, 200, 255, 0.6);
+      margin-top: 6px;
+      letter-spacing: 1px;
+    }
+
+    .neon-line {
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #00eaff, #a855f7, #ff00cc, transparent);
+      margin: 20px auto;
+      border-radius: 2px;
+      box-shadow: 0 0 10px #00eaff, 0 0 20px #a855f7;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 20px;
+      padding: 32px 36px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.08);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .glass-card:hover {
+      box-shadow: 0 8px 40px rgba(0,234,255,0.15), 0 0 0 1px rgba(0,234,255,0.15), inset 0 1px 0 rgba(255,255,255,0.1);
+    }
+
+    .effective-date {
+      text-align: center;
+      font-size: 0.85rem;
+      color: rgba(200,200,255,0.5);
+      margin-bottom: 8px;
+    }
+
+    .intro-text {
+      text-align: center;
+      font-size: 1rem;
+      color: rgba(220,220,255,0.75);
+      line-height: 1.7;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #67e8f9;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: linear-gradient(180deg, #00eaff, #a855f7);
+      border-radius: 2px;
+      box-shadow: 0 0 8px #00eaff;
+      flex-shrink: 0;
+    }
+
+    p, li {
+      font-size: 0.95rem;
+      color: rgba(210,210,255,0.75);
+      line-height: 1.75;
+    }
+
+    ul { padding-left: 20px; margin-top: 8px; }
+    li { margin-bottom: 6px; }
+
+    a {
+      color: #00eaff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(0,234,255,0.3);
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    a:hover { color: #ff00cc; border-color: rgba(255,0,204,0.5); }
+
+    .highlight-box {
+      background: rgba(0,234,255,0.07);
+      border: 1px solid rgba(0,234,255,0.2);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-top: 12px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .tag {
+      background: rgba(168,85,247,0.12);
+      border: 1px solid rgba(168,85,247,0.3);
+      border-radius: 20px;
+      padding: 5px 14px;
+      font-size: 0.82rem;
+      color: #c084fc;
+    }
+
+    .contact-card { text-align: center; }
+    .contact-card p { margin-bottom: 12px; }
+
+    .email-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, rgba(255,0,204,0.15), rgba(0,234,255,0.15));
+      border: 1px solid rgba(0,234,255,0.3);
+      border-radius: 30px;
+      padding: 10px 28px;
+      font-size: 1rem;
+      color: #00eaff;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      box-shadow: 0 0 16px rgba(0,234,255,0.15);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.8rem;
+      color: rgba(200,200,255,0.35);
+    }
+
+    footer a { color: rgba(168,85,247,0.7); border-bottom-color: rgba(168,85,247,0.3); }
+    footer p + p { margin-top: 6px; }
+
+    @media (max-width: 600px) {
+      .glass-card { padding: 22px 18px; }
+      .logo-title { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="logo-title">Sherubhai XO</div>
+    <div class="subtitle">Privacy Policy</div>
+    <div class="neon-line"></div>
+  </header>
+
+  <div class="glass-card">
+    <p class="effective-date">Effective Date: July 1, 2025</p>
+    <p class="intro-text">
+      Your privacy matters to us. This Privacy Policy explains what information <strong>Sherubhai XO</strong>
+      collects, how it is used, and your rights regarding that information.
+    </p>
+  </div>
+
+  <div class="glass-card">
+    <h2>1. About the Game</h2>
+    <p>Sherubhai XO is a casual mobile Tic Tac Toe puzzle and strategy game themed around the popular "Sherubhai" character. It is free-to-play and supported by Google AdMob advertisements. The Game does not require account registration or login.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>2. Information We Collect</h2>
+    <p>We do <strong>not</strong> collect any personally identifiable information (PII) such as your name, email, phone number, or location. The only data involved is:</p>
+    <ul>
+      <li><strong>Local Game Data:</strong> Scores and game progress stored entirely on your device using local storage. This data never leaves your device.</li>
+      <li><strong>Ad-Related Data:</strong> Google AdMob may collect non-personal device identifiers (e.g., advertising ID, device type, OS version) and usage analytics solely for ad delivery and performance measurement.</li>
+    </ul>
+    <div class="tag-row">
+      <span class="tag">No Account Required</span>
+      <span class="tag">No Personal Data Collected</span>
+      <span class="tag">No Location Tracking</span>
+      <span class="tag">No Cloud Sync</span>
+    </div>
+  </div>
+
+  <div class="glass-card">
+    <h2>3. How We Use Information</h2>
+    <p>The non-personal data collected via Google AdMob is used exclusively for:</p>
+    <ul>
+      <li>Delivering relevant advertisements within the Game</li>
+      <li>Measuring ad performance and analytics</li>
+      <li>Complying with Google Play Developer Policies</li>
+    </ul>
+    <p style="margin-top:10px;">We do not sell, trade, or share any data with third parties beyond what is required for ad delivery through Google AdMob.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>4. Google AdMob &amp; Third-Party Advertising</h2>
+    <p>Sherubhai XO uses <strong>Google AdMob</strong> to display:</p>
+    <ul>
+      <li>Anchored Adaptive Banner Ads</li>
+      <li>Interstitial Ads between game sessions</li>
+    </ul>
+    <p style="margin-top:10px;">Google AdMob operates under its own privacy policy. We encourage you to review it:</p>
+    <div class="highlight-box">
+      <p>
+        Google Privacy Policy:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+      </p>
+      <p style="margin-top:6px;">
+        AdMob &amp; Ads:
+        <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">support.google.com/admob</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="glass-card">
+    <h2>5. Advertising ID &amp; Your Choices</h2>
+    <p>Google AdMob may use your device's Advertising ID to serve personalized ads. You can opt out of personalized advertising at any time through your device settings:</p>
+    <ul>
+      <li><strong>Android:</strong> Settings → Google → Ads → Opt out of Ads Personalization</li>
+    </ul>
+    <p style="margin-top:10px;">Opting out will not remove ads from the Game but will result in non-personalized ads being shown.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>6. Children's Privacy</h2>
+    <p>Sherubhai XO is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information, please contact us immediately and we will take steps to remove such information.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>7. Data Storage &amp; Security</h2>
+    <p>All game data (scores, progress) is stored locally on your device and is never transmitted to our servers. We do not operate any backend servers or databases for this Game. Uninstalling the Game will permanently erase all locally stored data.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>8. Haptic Feedback &amp; Sound</h2>
+    <p>The Game uses your device's haptic engine and audio system for in-game feedback. These features do not collect or transmit any data. They can be disabled within the Game's settings.</p>
+  </div>
+
+  <div class="glass-card">
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for legal compliance. Updates will be posted on this page with a revised effective date. Continued use of the Game after changes constitutes acceptance of the updated policy.</p>
+  </div>
+
+  <div class="glass-card contact-card">
+    <h2 style="justify-content:center;">10. Contact Us</h2>
+    <p>For any privacy-related questions, concerns, or requests, please contact us at:</p>
+    <a href="mailto:Walunjrohit38@gmail.com" class="email-badge">Walunjrohit38@gmail.com</a>
+    <p style="margin-top:16px; font-size:0.85rem; color:rgba(200,200,255,0.45);">We aim to respond within 3–5 business days.</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Sherubhai XO. All rights reserved.</p>
+    <p><a href="terms-and-conditions.html">Terms &amp; Conditions</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
